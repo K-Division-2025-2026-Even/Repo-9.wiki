@@ -1,155 +1,118 @@
-# Automatic Stacking Machine
-## Configurations and Components
+# Pertinent Information Gathering Document  
+## Simple Box Stacking Mechanism
 
-This document describes different possible configurations of an automatic stacking machine along with the components required for each configuration.
-
----
-
-# 1. Lead Screw Linear Stacking Configuration
-
-## Working Principle
-In this configuration, the motor rotates a **lead screw** which converts rotary motion into **precise linear motion**.  
-The platform holding the object moves up or down along guide rods to stack items layer by layer.
-
-This configuration is commonly used in:
-- 3D printers
-- CNC machines
-- Automated pick-and-place systems
-
-### Advantages
-- High positioning accuracy
-- Stable vertical stacking
-- Easy motor control using stepper motors
-
-### Limitations
-- Slightly higher cost
-- Requires alignment of guide rods
+### Project Context
+This document presents different possible **configurations of a simple box stacking mechanism**, along with the **information sources and components required** for building the system.  
+The mechanism shown in the reference design uses **guide rollers and a vertical lifting platform** to stack boxes in a controlled manner.
 
 ---
 
-## Components Used
+# 1. Different Configurations of the Stacking Mechanism
 
-| Component | Description | Image | Link |
-|-----------|-------------|-------|------|
-| Arduino Uno | Microcontroller that controls motors and sensors | ![Arduino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg) | https://store.arduino.cc/products/arduino-uno-rev3 |
-| Stepper Motor (28BYJ-48) | Motor that rotates in precise steps for controlled movement | ![Stepper Motor](https://upload.wikimedia.org/wikipedia/commons/8/87/28BYJ-48_Stepper_Motor.jpg) | https://components101.com/motors/28byj-48-stepper-motor |
-| Lead Screw | Converts rotational motion into linear movement | ![Lead Screw](https://upload.wikimedia.org/wikipedia/commons/e/e5/Leadscrew.jpg) | https://www.misumi-ec.com |
-| Linear Bearings (LM8UU) | Allows smooth sliding motion along rods | ![Linear Bearing](https://upload.wikimedia.org/wikipedia/commons/0/0e/LM8UU_linear_bearing.jpg) | https://www.robotdigg.com/product/113 |
-| Smooth Rod | Provides guiding support for vertical movement | ![Smooth Rod](https://upload.wikimedia.org/wikipedia/commons/3/35/Steel_Rod.jpg) | https://www.mcmaster.com |
+Different engineering configurations can achieve the same stacking goal. Each configuration varies in complexity, cost, and precision.
 
 ---
 
-# 2. Conveyor Based Stacking Configuration
+## 1. Roller Guided Stacking Mechanism
 
-## Working Principle
-Objects move along a **conveyor belt** until detected by a sensor.  
-A mechanical arm or pushing mechanism moves the object into a stack.
+**Working Principle**
 
-This configuration is widely used in:
-- Packaging industries
-- Warehouse sorting systems
-- Food processing lines
+Boxes move through a **roller guiding frame** which keeps them aligned.  
+A **vertical lifting platform** pushes the stack upward while a new box slides underneath the stack.
 
-### Advantages
-- Continuous operation
-- Suitable for large-scale stacking
-- Easy integration with sensors
+**Applications**
 
-### Limitations
-- Requires multiple motors
-- Needs object detection sensors
+- Paper stacking machines
+- Packaging systems
+- Conveyor sorting systems
 
 ---
 
-## Components Used
+## 2. Conveyor Belt Stacking System
 
-| Component | Description | Image | Link |
-|-----------|-------------|-------|------|
-| Conveyor Belt System | Moves objects toward stacking area | ![Conveyor](https://upload.wikimedia.org/wikipedia/commons/2/2e/Conveyor_belt.jpg) | https://www.dornerconveyors.com |
-| IR Sensor | Detects objects arriving on conveyor | ![IR Sensor](https://upload.wikimedia.org/wikipedia/commons/3/3f/IR_Proximity_Sensor.jpg) | https://components101.com/sensors/ir-sensor-module |
-| Servo Motor | Used to push objects into stacking position | ![Servo Motor](https://upload.wikimedia.org/wikipedia/commons/3/3b/Servo_Motor.jpg) | https://www.towerpro.com.tw |
-| Arduino Nano | Controls sensors and motors | ![Arduino Nano](https://upload.wikimedia.org/wikipedia/commons/3/3e/Arduino_Nano.jpg) | https://store.arduino.cc/products/arduino-nano |
+**Working Principle**
 
----
+Boxes move along a **conveyor belt**.  
+Sensors detect the arrival of a box and activate a **pushing arm or lift mechanism** that places the box onto a stack.
 
-# 3. Robotic Arm Stacking Configuration
+**Applications**
 
-## Working Principle
-A robotic arm with multiple joints moves objects and places them in stacks.  
-Each joint is controlled by a servo motor or stepper motor.
-
-This configuration is commonly used in:
-- Industrial palletizing robots
 - Warehouse automation
-- Assembly lines
-
-### Advantages
-- Very flexible
-- Can stack objects in different patterns
-- High automation capability
-
-### Limitations
-- High complexity
-- Requires programming and calibration
+- Parcel sorting centers
+- Manufacturing packaging lines
 
 ---
 
-## Components Used
+## 3. Lead Screw Lift Stacking System
+
+**Working Principle**
+
+A **stepper motor rotates a lead screw**, converting rotary motion into vertical linear motion.  
+The lifting platform moves precisely up or down to position boxes during stacking.
+
+**Applications**
+
+- CNC machines
+- 3D printers
+- precision pick-and-place systems
+
+---
+
+## 4. Robotic Arm Stacking System
+
+**Working Principle**
+
+A robotic arm with multiple joints picks boxes from one location and places them onto a stack.
+
+**Applications**
+
+- palletizing robots
+- industrial automation
+- warehouse logistics
+
+---
+
+# 2. Information Sources and References
+
+| SI No | Configuration | Description | Link |
+|------|---------------|-------------|------|
+| 1 | Roller Guided Stacker | Uses rollers to guide boxes while a platform lifts stacks vertically | https://www.mechanicalprinciples.com |
+| 2 | Conveyor Stacking System | Conveyor belt transports boxes to stacking area | https://www.dornerconveyors.com |
+| 3 | Lead Screw Lift System | Lead screw converts rotary motor motion into vertical movement | https://www.misumi-ec.com |
+| 4 | Robotic Arm Stacker | Multi-axis robotic arm stacks objects automatically | https://www.universal-robots.com |
+| 5 | Automated Warehouse Stacker | Industrial stacking system used in warehouses | https://www.daifuku.com |
+
+---
+
+# 3. Components Used in the Stacking Mechanism
 
 | Component | Description | Image | Link |
 |-----------|-------------|-------|------|
-| Servo Motor | Controls the joint movement of robotic arm | ![Servo Motor](https://upload.wikimedia.org/wikipedia/commons/3/3b/Servo_Motor.jpg) | https://components101.com/motors/servo-motor-basics |
-| Robotic Arm Frame | Mechanical structure that holds motors and links | ![Robot Arm](https://upload.wikimedia.org/wikipedia/commons/e/e6/Robot_arm.jpg) | https://www.thingiverse.com |
-| Arduino Mega | Controls multiple motors simultaneously | ![Arduino Mega](https://upload.wikimedia.org/wikipedia/commons/9/95/Arduino_Mega_2560_R3.jpg) | https://store.arduino.cc/products/arduino-mega-2560 |
+| Frame Structure | Structural frame that supports the entire stacking machine | ![Frame](https://upload.wikimedia.org/wikipedia/commons/8/89/Steel_frame_structure.jpg) | https://www.mcmaster.com |
+| Guide Rollers | Cylindrical rollers used to guide and align boxes | ![Roller](https://upload.wikimedia.org/wikipedia/commons/6/6a/Roller_conveyor.jpg) | https://www.dornerconveyors.com |
+| Linear Guide Rods | Smooth rods used to guide vertical movement | ![Guide Rod](https://upload.wikimedia.org/wikipedia/commons/3/35/Steel_Rod.jpg) | https://www.mcmaster.com |
+| Linear Bearings | Bearings that allow smooth sliding motion along rods | ![Linear Bearing](https://upload.wikimedia.org/wikipedia/commons/0/0e/LM8UU_linear_bearing.jpg) | https://www.robotdigg.com |
+| Lead Screw | Converts rotary motion into linear motion | ![Lead Screw](https://upload.wikimedia.org/wikipedia/commons/e/e5/Leadscrew.jpg) | https://www.misumi-ec.com |
+| Stepper Motor | Motor that moves in precise steps for controlled motion | ![Stepper Motor](https://upload.wikimedia.org/wikipedia/commons/8/87/28BYJ-48_Stepper_Motor.jpg) | https://components101.com/motors/28byj-48-stepper-motor |
+| Servo Motor | Motor used for pushing or gripping boxes | ![Servo Motor](https://upload.wikimedia.org/wikipedia/commons/3/3b/Servo_Motor.jpg) | https://components101.com/motors/servo-motor-basics |
+| Conveyor Belt | Used to transport boxes into stacking area | ![Conveyor Belt](https://upload.wikimedia.org/wikipedia/commons/2/2e/Conveyor_belt.jpg) | https://www.dornerconveyors.com |
+| Arduino Controller | Microcontroller used to control sensors and motors | ![Arduino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg) | https://store.arduino.cc/products/arduino-uno-rev3 |
+| IR Sensor | Detects the presence of boxes in the stacking area | ![IR Sensor](https://upload.wikimedia.org/wikipedia/commons/3/3f/IR_Proximity_Sensor.jpg) | https://components101.com/sensors/ir-sensor-module |
 
 ---
 
-# 4. Pulley and Crane Stacking Configuration
+# 4. Conclusion
 
-## Working Principle
-A **pulley-based lifting system** raises objects and lowers them onto a stack.  
-This system uses mechanical advantage to lift loads using minimal force.
+Different stacking machine configurations provide different advantages depending on:
 
-Commonly used in:
-- Crane systems
-- Material lifting mechanisms
-- Educational mechanical models
-
-### Advantages
-- Simple mechanical design
-- Low cost
-- Easy to build for student projects
-
-### Limitations
-- Lower precision
-- Requires careful balancing
-
----
-
-## Components Used
-
-| Component | Description | Image | Link |
-|-----------|-------------|-------|------|
-| Pulley Wheel | Changes direction of force to lift objects | ![Pulley](https://upload.wikimedia.org/wikipedia/commons/1/1f/Pulley.jpg) | https://www.engineeringtoolbox.com |
-| Nylon String | Used for lifting mechanism | ![String](https://upload.wikimedia.org/wikipedia/commons/5/5a/Rope.jpg) | https://www.amazon.in |
-| Wooden Frame | Structural support for crane | ![Frame](https://upload.wikimedia.org/wikipedia/commons/4/4c/Wood_Frame.jpg) | https://www.homedepot.com |
-
----
-
-# Conclusion
-
-Different stacking machine configurations offer different benefits depending on:
-
-- Budget
-- Accuracy requirements
-- Complexity
-- Automation level
+- **Cost**
+- **Accuracy**
+- **Automation level**
+- **Mechanical complexity**
 
 For a **student engineering project**, the most practical configurations are:
 
-1. Lead screw linear stacking system  
-2. Conveyor stacking system  
+- Roller Guided Stacking Mechanism  
+- Lead Screw Lift Stacking System  
 
-These provide a good balance between **mechanical learning, automation, and cost**.
-
----
+These systems provide a balance between **mechanical learning, automation, and affordability**.
