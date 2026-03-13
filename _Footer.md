@@ -1,17 +1,155 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="1h8k74g" data-start="310" data-end="361" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px 0px 8px; padding: 0px; font-size: 24px; font-weight: 600; line-height: 1.33333; --tw-font-weight: 600; color: rgb(255, 255, 255); --tw-tracking: 0em; letter-spacing: normal; font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, &quot;sans-serif&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(53, 53, 53); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Table 1: Information Collected by Various Sources</h1><div class="TyagGW_tableContainer" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; --thread-content-width: min(calc(100cqw - 2 * var(--thread-content-margin,0)), var(--thread-content-max-width)); --thread-gutter-size: calc((100cqw - var(--thread-content-width)) / 2); width: 100cqw; margin-inline: 0px; scrollbar-width: thin; overflow-x: auto; color: rgb(255, 255, 255); font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, &quot;sans-serif&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(53, 53, 53); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; display: flex; width: fit-content; flex-direction: column-reverse; margin-inline: 0px; pointer-events: auto;">
-SI. No. | Components or Parts Used | Mechanism / Working Principle Identified | Links
--- | -- | -- | --
-1 | None (purely mechanical system), 6V gear motor, battery pack, gears, linkage arms, funnel | Single Motor Domino Stacker: A mechanical stacking system using one motor and a gear train to operate a piston and linkage mechanism. Domino pieces are fed from a funnel and stacked in upright alignment automatically. No sensors or programming are required. | Hackster.io
-2 | Wooden blocks or LEGO bricks, flat surface | Slanting Tower Stacking Demonstration: Demonstrates stacking using the reverse piling method. The activity explains the concept of center of mass and stability while stacking objects vertically. | TU Delft Physics Demonstration
-3 | Arduino board, stepper motor, motor driver, lead screw, drawer slides | Precision Linear Motion Rail: A stacking mechanism where rotary motion from the stepper motor is converted into linear motion using a lead screw to accurately position objects before stacking. | DPReview Forum
-4 | Arduino Mega, stepper motors, mechanical legs, voltage regulators | Multi-Axis Stacking System: A robotic stacking system that uses multiple motors to move in different directions and stack objects precisely using coordinated motion. | arXiv Research Paper
-5 | Photoelectric sensors, conveyor system, mounting brackets | Factory Automation Using Sensors: Sensors detect objects on a conveyor and trigger a stacking mechanism that places objects in organized stacks. | Balluff Industrial Blog
-6 | Arduino Mega, stepper motors, servo motor, aluminum frame, lead screws | 3-Axis LEGO Stacker: A student-built stacking machine that uses three axes of movement with stepper motors and mechanical frame structures to stack objects automatically. | MIT Fab Lab Documentation
-7 | Stepper motor, lead screw, coupler, mounting base | DIY Linear Actuator: Rotary motion from a motor is converted into linear motion using a lead screw mechanism to move a platform vertically for stacking operations. | Smooth Motor Tutorial
-8 | Cardboard, string, craft sticks, small cups, weights | NASA Crane Stacking Challenge: A simple mechanical crane system built using cardboard and string. Demonstrates pulley and lever mechanisms to lift and stack objects. | NASA STEM Activity
+# Automatic Stacking Machine
+## Configurations and Components
 
-</div></div><hr data-start="8871" data-end="8874" style="box-sizing: border-box; border-width: 1px 0px 0px; border-style: solid; border-color: rgba(255, 255, 255, 0.15); border-image: initial; margin: 3em 0px; padding: 0px; height: 0px; color: inherit; margin-block: 28px; clear: both; font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, &quot;sans-serif&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(53, 53, 53); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p data-start="8876" data-end="9022" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px 0px 0.5rem; padding: 0px; margin-block: 4px; color: rgb(255, 255, 255); font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, &quot;sans-serif&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(53, 53, 53); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">If you want, I can also help you<span> </span><strong data-start="8909" data-end="8957" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">turn this into a perfect submission document</strong>, because a few extra things can<span> </span><strong data-start="8990" data-end="9021" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">impress the evaluator a lot</strong>:</p><ul data-start="9024" data-end="9213" data-is-last-node="" data-is-only-node="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px 0px 4px; padding: 0px 0px 0px 1.625em; list-style: disc; color: rgb(255, 255, 255); font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, &quot;sans-serif&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(53, 53, 53); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li data-section-id="1wye8l7" data-start="9024" data-end="9052" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0.5em 0px; padding: 0px 0px 0px 0.375em; margin-block: 0px;"><p data-start="9026" data-end="9052" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; margin-block: 4px;">add<span> </span><strong data-start="9030" data-end="9052" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">real website links</strong></p></li><li data-section-id="11w36bx" data-start="9053" data-end="9093" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0.5em 0px; padding: 0px 0px 0px 0.375em; margin-block: 0px;"><p data-start="9055" data-end="9093" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; margin-block: 4px;">add<span> </span><strong data-start="9059" data-end="9093" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">one stacking mechanism diagram</strong></p></li><li data-section-id="14vd3sv" data-start="9094" data-end="9133" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0.5em 0px; padding: 0px 0px 0px 0.375em; margin-block: 0px;"><p data-start="9096" data-end="9133" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; margin-block: 4px;">add<span> </span><strong data-start="9100" data-end="9133" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">a simple system block diagram</strong></p></li><li data-section-id="qcxcip" data-start="9134" data-end="9213" data-is-last-node="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0.5em 0px; padding: 0px 0px 0px 0.375em; margin-block: 0px;"><p data-start="9136" data-end="9213" data-is-last-node="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; margin-block: 4px;">format it for<span> </span><strong data-start="9150" data-end="9181" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.05); margin: 0px; padding: 0px; font-weight: 600; color: rgb(255, 255, 255); --tw-font-weight: 600;">exact Word submission style</strong><span> </span>(spacing, headings, numbering).</p></li></ul><!--EndFragment-->
-</body>
-</html>
+This document describes different possible configurations of an automatic stacking machine along with the components required for each configuration.
+
+---
+
+# 1. Lead Screw Linear Stacking Configuration
+
+## Working Principle
+In this configuration, the motor rotates a **lead screw** which converts rotary motion into **precise linear motion**.  
+The platform holding the object moves up or down along guide rods to stack items layer by layer.
+
+This configuration is commonly used in:
+- 3D printers
+- CNC machines
+- Automated pick-and-place systems
+
+### Advantages
+- High positioning accuracy
+- Stable vertical stacking
+- Easy motor control using stepper motors
+
+### Limitations
+- Slightly higher cost
+- Requires alignment of guide rods
+
+---
+
+## Components Used
+
+| Component | Description | Image | Link |
+|-----------|-------------|-------|------|
+| Arduino Uno | Microcontroller that controls motors and sensors | ![Arduino](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg) | https://store.arduino.cc/products/arduino-uno-rev3 |
+| Stepper Motor (28BYJ-48) | Motor that rotates in precise steps for controlled movement | ![Stepper Motor](https://upload.wikimedia.org/wikipedia/commons/8/87/28BYJ-48_Stepper_Motor.jpg) | https://components101.com/motors/28byj-48-stepper-motor |
+| Lead Screw | Converts rotational motion into linear movement | ![Lead Screw](https://upload.wikimedia.org/wikipedia/commons/e/e5/Leadscrew.jpg) | https://www.misumi-ec.com |
+| Linear Bearings (LM8UU) | Allows smooth sliding motion along rods | ![Linear Bearing](https://upload.wikimedia.org/wikipedia/commons/0/0e/LM8UU_linear_bearing.jpg) | https://www.robotdigg.com/product/113 |
+| Smooth Rod | Provides guiding support for vertical movement | ![Smooth Rod](https://upload.wikimedia.org/wikipedia/commons/3/35/Steel_Rod.jpg) | https://www.mcmaster.com |
+
+---
+
+# 2. Conveyor Based Stacking Configuration
+
+## Working Principle
+Objects move along a **conveyor belt** until detected by a sensor.  
+A mechanical arm or pushing mechanism moves the object into a stack.
+
+This configuration is widely used in:
+- Packaging industries
+- Warehouse sorting systems
+- Food processing lines
+
+### Advantages
+- Continuous operation
+- Suitable for large-scale stacking
+- Easy integration with sensors
+
+### Limitations
+- Requires multiple motors
+- Needs object detection sensors
+
+---
+
+## Components Used
+
+| Component | Description | Image | Link |
+|-----------|-------------|-------|------|
+| Conveyor Belt System | Moves objects toward stacking area | ![Conveyor](https://upload.wikimedia.org/wikipedia/commons/2/2e/Conveyor_belt.jpg) | https://www.dornerconveyors.com |
+| IR Sensor | Detects objects arriving on conveyor | ![IR Sensor](https://upload.wikimedia.org/wikipedia/commons/3/3f/IR_Proximity_Sensor.jpg) | https://components101.com/sensors/ir-sensor-module |
+| Servo Motor | Used to push objects into stacking position | ![Servo Motor](https://upload.wikimedia.org/wikipedia/commons/3/3b/Servo_Motor.jpg) | https://www.towerpro.com.tw |
+| Arduino Nano | Controls sensors and motors | ![Arduino Nano](https://upload.wikimedia.org/wikipedia/commons/3/3e/Arduino_Nano.jpg) | https://store.arduino.cc/products/arduino-nano |
+
+---
+
+# 3. Robotic Arm Stacking Configuration
+
+## Working Principle
+A robotic arm with multiple joints moves objects and places them in stacks.  
+Each joint is controlled by a servo motor or stepper motor.
+
+This configuration is commonly used in:
+- Industrial palletizing robots
+- Warehouse automation
+- Assembly lines
+
+### Advantages
+- Very flexible
+- Can stack objects in different patterns
+- High automation capability
+
+### Limitations
+- High complexity
+- Requires programming and calibration
+
+---
+
+## Components Used
+
+| Component | Description | Image | Link |
+|-----------|-------------|-------|------|
+| Servo Motor | Controls the joint movement of robotic arm | ![Servo Motor](https://upload.wikimedia.org/wikipedia/commons/3/3b/Servo_Motor.jpg) | https://components101.com/motors/servo-motor-basics |
+| Robotic Arm Frame | Mechanical structure that holds motors and links | ![Robot Arm](https://upload.wikimedia.org/wikipedia/commons/e/e6/Robot_arm.jpg) | https://www.thingiverse.com |
+| Arduino Mega | Controls multiple motors simultaneously | ![Arduino Mega](https://upload.wikimedia.org/wikipedia/commons/9/95/Arduino_Mega_2560_R3.jpg) | https://store.arduino.cc/products/arduino-mega-2560 |
+
+---
+
+# 4. Pulley and Crane Stacking Configuration
+
+## Working Principle
+A **pulley-based lifting system** raises objects and lowers them onto a stack.  
+This system uses mechanical advantage to lift loads using minimal force.
+
+Commonly used in:
+- Crane systems
+- Material lifting mechanisms
+- Educational mechanical models
+
+### Advantages
+- Simple mechanical design
+- Low cost
+- Easy to build for student projects
+
+### Limitations
+- Lower precision
+- Requires careful balancing
+
+---
+
+## Components Used
+
+| Component | Description | Image | Link |
+|-----------|-------------|-------|------|
+| Pulley Wheel | Changes direction of force to lift objects | ![Pulley](https://upload.wikimedia.org/wikipedia/commons/1/1f/Pulley.jpg) | https://www.engineeringtoolbox.com |
+| Nylon String | Used for lifting mechanism | ![String](https://upload.wikimedia.org/wikipedia/commons/5/5a/Rope.jpg) | https://www.amazon.in |
+| Wooden Frame | Structural support for crane | ![Frame](https://upload.wikimedia.org/wikipedia/commons/4/4c/Wood_Frame.jpg) | https://www.homedepot.com |
+
+---
+
+# Conclusion
+
+Different stacking machine configurations offer different benefits depending on:
+
+- Budget
+- Accuracy requirements
+- Complexity
+- Automation level
+
+For a **student engineering project**, the most practical configurations are:
+
+1. Lead screw linear stacking system  
+2. Conveyor stacking system  
+
+These provide a good balance between **mechanical learning, automation, and cost**.
+
+---
